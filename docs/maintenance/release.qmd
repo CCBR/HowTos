@@ -4,6 +4,8 @@ author: "[Kelly Sovacool](https://github.com/kelly-sovacool)"
 ---
 
 How to release new versions of our pipelines and tools using our semi-automated workflow.
+To learn how the `draft-release` and `post-release` workflows work together, see
+the [CCBR actions release workflow guide](https://ccbr.github.io/actions/release-workflow.html).
 
 ## Check the repo contents
 
